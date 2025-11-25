@@ -7,32 +7,14 @@ CMAF-Net: Cross-Modal Attention Fusion with Information-Theoretic Regularization
 CMAF-Net combines convolutional and transformer streams with cross-modal attention and information-theoretic regularization to improve classification of breast cancer histopathology images under severe class imbalance.
 
 
-1. Repository structure
+The code includes:
+- `cmaf_model.py`: CMAF-Net architecture.
+- `dataset.py`: dataset loaders and transformations.
+- `train.py`: training and evaluation script.
+- `utils.py`: metrics and helper functions.
+- `sweep.py`: optional hyperparameter sweep script.
+- `splits/`: train/validation/test splits for IDC and BreakHis.
+- `notebooks/`: analysis and visualisation notebooks.
+- `figures/`: figures generated from experiments (e.g., confusion matrices).
 
-CMAF-Net/
-│
-├─ README.md
-├─ requirements.txt        
-├─ .gitignore
-│
-├─ src/
-│   ├─ cmaf_model.py       # CMAF-Net architecture
-│   ├─ dataset.py          # dataset loaders and transforms
-│   ├─ train.py            # training / evaluation script
-│   ├─ utils.py            # metrics, logging, helpers
-│   └─ sweep.py            # (optional) hyperparameter sweep
-│
-├─ configs/
-│   ├─ breakhis.yaml       # config for BreakHis
-│   └─ idc.yaml            # config for IDC
-│
-├─ splits/                 # train/val/test split files
-│   ├─ breakhis/
-│   └─ idc/
-│
-├─ notebooks/
-│   └─ CMAFNet_analysis.ipynb      
-│
-└─ figures/
-    
-
+**Note: At this stage (as the manuscript is under review) the repository is kept private; source code, trained weights, and experiment scripts will be released publicly upon acceptance of the manuscript.**
